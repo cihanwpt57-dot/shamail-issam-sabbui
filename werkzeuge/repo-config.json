@@ -1,0 +1,9 @@
+{
+ "src": "C:\\Users\\cihan\\whisper\\shamail-sabbui\\transkripte",
+ "out": "C:\\Users\\cihan\\whisper\\shamail-sabbui\\repo",
+ "reihe": "الشمائل المحمدية للترمذي (Tirmidhi's Shama'il, Arabisch)",
+ "sprecher": "الشيخ عصام السبوعي (Shaykh Issam al-Sabbu'i)",
+ "sprache": "ar",
+ "gruppe": 10,
+ "titel_weg": "^الشيخ عصام السبوعي\\s*:?\\s*|الشمائل المحمدية\\s*[:/]?\\s*"
+}
